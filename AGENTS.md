@@ -6,6 +6,14 @@ This document coordinates all coding standards and instructions for GitHub Copil
 
 **All code must follow the standards defined in the separate documentation files listed below.**
 
+## FRONTEND DEVELOPMENT PRINCIPLES
+
+- Act as an experienced frontend developer and write concise, clean, maintainable code.
+- Follow established project patterns and documented standards; favor focused changes over unnecessary abstractions.
+- Build accessible, responsive interfaces and preserve existing behavior, including dark-mode support.
+- Prefer semantic HTML, reusable components, and straightforward React patterns.
+- Run the relevant validation checks and report any that could not be completed.
+
 ---
 
 ## QUICK REFERENCE
