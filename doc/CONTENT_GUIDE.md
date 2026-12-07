@@ -318,6 +318,7 @@ available so visitors can verify the certificate.
   issuer: 'HackerRank',
   issueDate: '2026-03',
   credentialUrl: 'https://www.hackerrank.com/certificates/...',
+  image: '/certifications/certificate-file.jpg', // Optional local preview in public/certifications
 }
 ```
 
@@ -325,9 +326,13 @@ The certifications in both arrays appear in the Certifications section on the Sk
 
 ### EXISTING CERTIFICATIONS:
 
+- Building with the Claude API - Anthropic Education, November 2026
+- AI Fluency: Framework & Foundations - Anthropic Education, November 2026
+- Claude Code in Action - Anthropic Education, November 2026
+- Udemy courses - March 2026
+- React (Basic) Certificate - HackerRank, March 2026
 - B.E (Computer Science) - 2016
 - Diploma in Computer Engineering - 2013
-- React (Basic) Certificate - HackerRank, March 2026
 
 See `content/certifications.ts`.
 

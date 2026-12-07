@@ -12,19 +12,22 @@ import ProjectCard from '@/components/ProjectCard';
 import ExperienceItem from '@/components/ExperienceItem';
 import SkillCard from '@/components/SkillCard';
 import { DeferredCarousel } from '@/components/DeferredCarousel';
+import { CertificationGrid } from '@/components/CertificationGrid';
 import { ABOUT_CONTENT, SITE_METADATA } from '@/content/site-config';
 import { getFeaturedBlogPosts } from '@/content/blog';
+import { getAllCertifications } from '@/content/certifications';
 import { getSortedExperiences, calculateTotalExperienceYears } from '@/content/experience';
 import { getFeaturedProjects } from '@/content/projects';
 import { sortSkillsByProficiency } from '@/content/skills';
 import { TESTIMONIALS } from '@/content/testimonials';
-import type { BlogPost, Experience, Project, Skill } from '@/types';
+import type { BlogPost, Certification, Experience, Project, Skill } from '@/types';
 
 export default function Home(): JSX.Element {
   const featuredProjects: readonly Project[] = getFeaturedProjects();
   const experiences: readonly Experience[] = getSortedExperiences();
   const skills: readonly Skill[] = sortSkillsByProficiency();
   const featuredBlogPosts: readonly BlogPost[] = getFeaturedBlogPosts();
+  const certifications: readonly Certification[] = getAllCertifications();
   const totalYears: number = calculateTotalExperienceYears();
 
   return (
@@ -130,6 +133,25 @@ export default function Home(): JSX.Element {
             )
           )}
         </div>
+      </SectionWrapper>
+
+      <SectionWrapper id="certifications" className="bg-[var(--home-background)]">
+        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div>
+            <p className="eyebrow mb-3">Learning &amp; credentials</p>
+            <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
+              Certifications
+            </h2>
+            <p className="mt-4 max-w-2xl leading-7 text-slate-600 dark:text-slate-400">
+              Professional courses and academic credentials, with verification links where
+              available.
+            </p>
+          </div>
+          <Link href="/skills" className="font-bold text-cyan-600 dark:text-cyan-400">
+            View skills &amp; credentials →
+          </Link>
+        </div>
+        <CertificationGrid certifications={certifications} />
       </SectionWrapper>
 
       <SectionWrapper id="projects" className="bg-[var(--home-background)]">

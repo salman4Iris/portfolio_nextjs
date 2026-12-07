@@ -229,6 +229,37 @@ import { SKILLS } from '@/content/skills';
 
 ---
 
+## CERTIFICATION GRID COMPONENT
+
+**Location:** `components/CertificationGrid.tsx`
+**Type:** Server component
+
+### PROPS
+
+```typescript
+interface CertificationGridProps {
+  readonly certifications: readonly Certification[];
+}
+```
+
+### FEATURES
+
+- Mobile certificate carousel and responsive tablet/desktop grid
+- Local certificate image preview and download when available
+- Issuer, title, and issue date
+- Optional credential ID and verification link
+
+### USAGE
+
+```typescript
+import { CertificationGrid } from '@/components/CertificationGrid';
+import { getAllCertifications } from '@/content/certifications';
+
+<CertificationGrid certifications={getAllCertifications()} />
+```
+
+---
+
 ## EXPERIENCE ITEM COMPONENT
 
 **Location:** `components/ExperienceItem.tsx`  
