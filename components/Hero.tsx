@@ -86,11 +86,11 @@ export const Hero = (): JSX.Element => {
   }, [isDeletingRole, roleIndex, visibleRoleLength]);
 
   return (
-    <section className="relative isolate min-h-[calc(100vh-4.75rem)] w-full overflow-hidden bg-[var(--home-background)] px-4 py-12 text-slate-900 sm:px-6 sm:py-16 dark:text-white lg:px-8 lg:py-20">
+    <section className="relative isolate min-h-[calc(100vh-4.75rem)] w-full overflow-hidden bg-[var(--home-background)] px-4 py-6 text-slate-900 sm:px-6 sm:py-8 dark:text-white lg:px-8 lg:py-12">
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_60%_28%,rgba(193,57,190,0.17),transparent_34%),radial-gradient(circle_at_72%_82%,rgba(0,180,255,0.14),transparent_30%)] dark:bg-[radial-gradient(circle_at_60%_28%,rgba(193,57,190,0.25),transparent_34%),radial-gradient(circle_at_72%_82%,rgba(0,180,255,0.18),transparent_30%)]" />
       <div className="absolute inset-0 -z-10 opacity-35 [background-image:radial-gradient(rgba(118,137,198,0.55)_1px,transparent_1px)] [background-size:88px_88px]" />
 
-      <div className="mx-auto grid max-w-7xl items-center gap-10 sm:gap-14 lg:grid-cols-2 lg:gap-12">
+      <div className="mx-auto grid max-w-7xl items-center gap-8 sm:gap-10 lg:grid-cols-2 lg:gap-8">
         <div className="hero-enter relative z-10 order-1 lg:order-1">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-sm font-bold text-emerald-800 shadow-sm dark:border-emerald-300/20 dark:bg-emerald-400/10 dark:text-emerald-200">
             <span className="h-2 w-2 rounded-full bg-emerald-500 shadow-[0_0_12px_rgba(16,185,129,0.75)]" />

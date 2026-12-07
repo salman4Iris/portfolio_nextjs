@@ -34,11 +34,11 @@ export default function Home(): JSX.Element {
     <div className="w-full bg-[var(--home-background)]">
       <Hero />
 
-      <SectionWrapper id="about" className="bg-[var(--home-background)]">
-        <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+      <SectionWrapper id="about" className="bg-[var(--home-background)] py-6 sm:py-8 lg:py-12">
+        <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
             <p className="eyebrow mb-3">Know more about me</p>
-            <h2 className="mb-5 text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
+            <h2 className="mb-4 text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
               {ABOUT_CONTENT.title}
             </h2>
             <p className="max-w-3xl text-base leading-8 text-slate-600 sm:text-lg dark:text-slate-400">
@@ -46,7 +46,7 @@ export default function Home(): JSX.Element {
             </p>
             <Link
               href="/about"
-              className="mt-7 inline-flex items-center gap-2 font-bold text-cyan-600 transition-colors hover:text-pink-500 dark:text-cyan-400"
+              className="mt-6 inline-flex items-center gap-2 font-bold text-cyan-600 transition-colors hover:text-pink-500 dark:text-cyan-400"
             >
               Read more about me <span aria-hidden="true">→</span>
             </Link>
@@ -75,8 +75,8 @@ export default function Home(): JSX.Element {
         </div>
       </SectionWrapper>
 
-      <SectionWrapper className="bg-[var(--home-section)]">
-        <div className="mb-10">
+      <SectionWrapper className="bg-[var(--home-section)] py-6 sm:py-8 lg:py-12">
+        <div className="mb-8">
           <p className="eyebrow mb-3">What I do</p>
           <h2 className="mb-4 text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
             Building useful digital experiences
@@ -93,8 +93,8 @@ export default function Home(): JSX.Element {
         />
       </SectionWrapper>
 
-      <SectionWrapper id="experience" className="bg-[var(--home-background)]">
-        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+      <SectionWrapper id="experience" className="bg-[var(--home-background)] py-6 sm:py-8 lg:py-12">
+        <div className="mb-8 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow mb-3">Career timeline</p>
             <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
@@ -105,7 +105,7 @@ export default function Home(): JSX.Element {
             View full experience →
           </Link>
         </div>
-        <div className="space-y-8">
+        <div>
           {experiences.slice(0, 2).map(
             (experience: Experience): JSX.Element => (
               <ExperienceItem key={experience.id} experience={experience} />
@@ -114,8 +114,8 @@ export default function Home(): JSX.Element {
         </div>
       </SectionWrapper>
 
-      <SectionWrapper id="skills" className="bg-[var(--home-section)]">
-        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+      <SectionWrapper id="skills" className="bg-[var(--home-section)] py-6 sm:py-8 lg:py-12">
+        <div className="mb-8 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow mb-3">Technical toolkit</p>
             <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
@@ -135,8 +135,11 @@ export default function Home(): JSX.Element {
         </div>
       </SectionWrapper>
 
-      <SectionWrapper id="certifications" className="bg-[var(--home-background)]">
-        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+      <SectionWrapper
+        id="certifications"
+        className="bg-[var(--home-background)] py-6 sm:py-8 lg:py-12"
+      >
+        <div className="mb-8 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow mb-3">Learning &amp; credentials</p>
             <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
@@ -154,8 +157,8 @@ export default function Home(): JSX.Element {
         <CertificationGrid certifications={certifications} />
       </SectionWrapper>
 
-      <SectionWrapper id="projects" className="bg-[var(--home-background)]">
-        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+      <SectionWrapper id="projects" className="bg-[var(--home-background)] py-6 sm:py-8 lg:py-12">
+        <div className="mb-8 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow mb-3">Selected work</p>
             <h2 className="mb-4 text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
@@ -179,8 +182,8 @@ export default function Home(): JSX.Element {
         </div>
       </SectionWrapper>
 
-      <SectionWrapper id="testimonials" className="bg-[var(--home-section)]">
-        <div className="mb-10">
+      <SectionWrapper id="testimonials" className="bg-[var(--home-section)] py-6 sm:py-8 lg:py-12">
+        <div className="mb-8">
           <p className="eyebrow mb-3">Trusted collaboration</p>
           <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
             What colleagues say
@@ -189,8 +192,8 @@ export default function Home(): JSX.Element {
         <DeferredCarousel kind="testimonials" testimonials={TESTIMONIALS} />
       </SectionWrapper>
 
-      <SectionWrapper id="blog" className="bg-[var(--home-background)]">
-        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+      <SectionWrapper id="blog" className="bg-[var(--home-background)] py-6 sm:py-8 lg:py-12">
+        <div className="mb-8 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow mb-3">From the notebook</p>
             <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">
@@ -228,16 +231,16 @@ export default function Home(): JSX.Element {
 
       <SectionWrapper
         id="contact"
-        className="bg-gradient-to-br from-cyan-600 via-indigo-600 to-fuchsia-600 py-16 sm:py-20"
+        className="bg-gradient-to-br from-cyan-600 via-indigo-600 to-fuchsia-600 py-6 sm:py-8 lg:py-12"
       >
         <div className="mx-auto max-w-3xl text-center">
           <p className="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-cyan-100">
             Let&apos;s work together
           </p>
-          <h2 className="mb-5 text-4xl font-black text-white sm:text-5xl">
+          <h2 className="mb-4 text-4xl font-black text-white sm:text-5xl">
             Have a challenging product to build?
           </h2>
-          <p className="mx-auto mb-8 max-w-2xl text-lg leading-8 text-blue-100">
+          <p className="mx-auto mb-6 max-w-2xl text-lg leading-8 text-blue-100">
             I&apos;m always interested in thoughtful products, complex frontend problems, and teams
             that care about the details. Immediate joiner, available for full-time opportunities.
           </p>
