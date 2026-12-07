@@ -285,8 +285,16 @@ export const SKILLS: readonly Skill[] = [
     relatedProjects: ['mcp-nexus'],
   },
   {
-    id: 'langgraph',
-    name: 'LangGraph',
+    id: 'agentic-ai',
+    name: 'Agentic AI',
+    category: SkillCategory.TOOLS,
+    proficiency: ProficiencyLevel.INTERMEDIATE,
+    yearsOfExperience: 1,
+    relatedProjects: ['fnol-claims-agentic-workflow'],
+  },
+  {
+    id: 'rag-pipeline',
+    name: 'RAG Pipelines',
     category: SkillCategory.TOOLS,
     proficiency: ProficiencyLevel.INTERMEDIATE,
     yearsOfExperience: 1,

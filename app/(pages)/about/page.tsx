@@ -126,7 +126,7 @@ export default function AboutPage(): JSX.Element {
             {
               title: 'Agentic AI Interfaces',
               description:
-                'LangGraph, AWS Bedrock, Claude, AgentStudio, MCP, and conversational UI',
+                'RAG pipelines, AWS Bedrock, Claude, AgentStudio, MCP, and conversational UI',
               icon: '🤖',
             },
             {

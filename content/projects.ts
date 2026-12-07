@@ -11,7 +11,7 @@ export const PROJECTS: readonly Project[] = [
     id: 'fnol-claims-agentic-workflow',
     title: 'FNOL Claims Agentic Workflow',
     description:
-      'Developed an AI-powered FNOL claims processing platform using LangGraph, AWS Bedrock, and Claude with a multi-agent architecture. Built FastAPI services for claim extraction, policy validation across eight business rules, risk assessment, and automated decision routing, with React dashboards for RBAC, audit trails, workflow monitoring, and PostgreSQL persistence.',
+      'Developed an AI-powered FNOL claims processing platform with Agentic AI workflows and a RAG pipeline using AWS Bedrock and Claude. Built FastAPI services for claim extraction, policy validation across eight business rules, risk assessment, and automated decision routing, with React dashboards for RBAC, audit trails, workflow monitoring, and PostgreSQL persistence.',
     shortDescription:
       'Multi-agent AI platform for automated first notice of loss claims processing',
     technologies: [
@@ -19,7 +19,8 @@ export const PROJECTS: readonly Project[] = [
       'React',
       'Python',
       'FastAPI',
-      'LangGraph',
+      'Agentic AI',
+      'RAG Pipeline',
       'AWS Bedrock',
       'Claude',
       'PostgreSQL',
@@ -29,7 +30,8 @@ export const PROJECTS: readonly Project[] = [
     company: 'Iris Software Pvt. Ltd.',
     highlights: [
       'Multi-agent FNOL claims workflow',
-      'LangGraph orchestration with AWS Bedrock and Claude',
+      'Agentic AI workflows with a RAG pipeline',
+      'AWS Bedrock and Claude integration',
       'FastAPI services for extraction and policy validation',
       'RBAC, audit trails, and workflow monitoring dashboard',
       'PostgreSQL persistence and automated decision routing',

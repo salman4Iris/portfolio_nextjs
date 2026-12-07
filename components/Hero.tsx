@@ -47,15 +47,16 @@ export const Hero = (): JSX.Element => {
     'Jest',
     'Node.js',
     'FastAPI',
-    'LangGraph',
+    'RAG Pipelines',
     'System Design',
   ];
   const heroBio: JSX.Element = (
     <>
       AI frontend engineer with {totalYears}+ years of experience turning complex agent workflows
       into clear, observable product experiences. I build scalable interfaces with{' '}
-      <strong>React, Next.js, TypeScript, React Flow, and LangGraph</strong>, backed by practical
-      full-stack experience across FastAPI, Node.js, Python, AWS Bedrock, Claude, and MCP.
+      <strong>React, Next.js, TypeScript, React Flow, and Agentic AI</strong>, backed by practical
+      full-stack experience across RAG pipelines, FastAPI, Node.js, Python, AWS Bedrock, Claude, and
+      MCP.
     </>
   );
 
@@ -244,7 +245,7 @@ export const Hero = (): JSX.Element => {
               &nbsp;&nbsp;interface:{' '}
               <span className="text-amber-300">&apos;observable + human&apos;</span>,
               <br />
-              &nbsp;&nbsp;agents: <span className="text-pink-400">LangGraph</span>
+              &nbsp;&nbsp;agents: <span className="text-pink-400">Agentic AI + RAG</span>
               <br />
               {'}'};
             </code>
