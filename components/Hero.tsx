@@ -16,11 +16,11 @@ import { calculateTotalExperienceYears } from '@/content/experience';
 import { PROJECTS } from '@/content/projects';
 
 const HERO_ROLES: readonly string[] = [
-  'Web Developer',
+  'AI Frontend Engineer',
+  'Agentic UI Engineer',
+  'React & Next.js Engineer',
+  'Frontend Architect',
   'Problem Solver',
-  'UI/UX Designer',
-  'Creative Coder',
-  'Tech Enthusiast',
 ];
 
 /**
@@ -35,26 +35,27 @@ export const Hero = (): JSX.Element => {
   const [isDeletingRole, setIsDeletingRole] = useState<boolean>(false);
   const skillPills: readonly string[] = [
     'React',
+    'React Flow',
     'Next.js',
     'Angular',
     'TypeScript',
-    'Node.js',
-    'Micro-frontends',
-    'AI/ML',
-    'Generative AI',
-    'React Flow',
+    'Redux',
     'AG Grid',
     'Tailwind CSS',
+    'Micro-frontends',
+    'REST APIs',
+    'Jest',
+    'Node.js',
+    'FastAPI',
+    'LangGraph',
     'System Design',
   ];
   const heroBio: JSX.Element = (
     <>
-      Senior Software Engineer with a strong track record of designing robust frontend architectures
-      and agentic AI interfaces. Over 9+ years, I&apos;ve architected enterprise-grade applications
-      for global leaders (including ETS and MarketAxess) leveraging{' '}
-      <strong>React, Next.js, Angular, TypeScript, React Flow, and AG Grid</strong>. Experienced in
-      delivering micro-frontend systems, node-based LLM orchestrations, and scalable UI platforms
-      that bridge complex backends with intuitive user experiences.
+      AI frontend engineer with {totalYears}+ years of experience turning complex agent workflows
+      into clear, observable product experiences. I build scalable interfaces with{' '}
+      <strong>React, Next.js, TypeScript, React Flow, and LangGraph</strong>, backed by practical
+      full-stack experience across FastAPI, Node.js, Python, AWS Bedrock, Claude, and MCP.
     </>
   );
 
@@ -90,6 +91,10 @@ export const Hero = (): JSX.Element => {
 
       <div className="mx-auto grid max-w-7xl items-center gap-10 sm:gap-14 lg:grid-cols-2 lg:gap-12">
         <div className="hero-enter relative z-10 order-1 lg:order-1">
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-sm font-bold text-emerald-800 shadow-sm dark:border-emerald-300/20 dark:bg-emerald-400/10 dark:text-emerald-200">
+            <span className="h-2 w-2 rounded-full bg-emerald-500 shadow-[0_0_12px_rgba(16,185,129,0.75)]" />
+            Open to AI Frontend / Agentic UI roles · Remote / Pan India
+          </div>
           <p className="mb-3 text-lg font-medium text-slate-600 sm:text-2xl dark:text-slate-400">
             Hey there! I&apos;m
           </p>
@@ -232,13 +237,14 @@ export const Hero = (): JSX.Element => {
               <span className="h-3 w-3 rounded-full bg-green-500" />
             </div>
             <code className="block font-mono text-sm leading-6 text-cyan-300">
-              <span className="text-pink-400">const</span> developer = {'{'}
+              <span className="text-pink-400">const</span> aiFrontend = {'{'}
               <br />
-              &nbsp;&nbsp;name: <span className="text-amber-300">&apos;Salman&apos;</span>,
+              &nbsp;&nbsp;engineer: <span className="text-amber-300">&apos;Salman&apos;</span>,
               <br />
-              &nbsp;&nbsp;skills: <span className="text-amber-300">&apos;React + AI&apos;</span>,
+              &nbsp;&nbsp;interface:{' '}
+              <span className="text-amber-300">&apos;observable + human&apos;</span>,
               <br />
-              &nbsp;&nbsp;passion: <span className="text-pink-400">true</span>
+              &nbsp;&nbsp;agents: <span className="text-pink-400">LangGraph</span>
               <br />
               {'}'};
             </code>

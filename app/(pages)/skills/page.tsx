@@ -41,8 +41,8 @@ export default function SkillsPage(): JSX.Element {
         <div className="mb-12">
           <h1 className="page-title mb-4">Skills</h1>
           <p className="max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-400">
-            A practical overview of my frontend architecture, AI interface, full-stack, and
-            engineering skills developed through 9+ years of professional experience.
+            A practical overview of my AI frontend, React, Next.js, TypeScript, and agentic UI
+            expertise, supported by LangGraph, MCP, AWS Bedrock, backend, and database skills.
           </p>
         </div>
       </SectionWrapper>
@@ -157,7 +157,8 @@ export default function SkillsPage(): JSX.Element {
           <div className="flex flex-wrap justify-center gap-4">
             <div className="rounded-full border border-white/20 bg-white/15 px-4 py-2">
               <p className="text-sm font-medium text-white">
-                Current Focus: AgentStudio, MCP, React Flow, Next.js, Python
+                Current Focus: React, Next.js, TypeScript, React Flow, LangGraph, Agentic AI
+                Interfaces
               </p>
             </div>
             <div className="rounded-full border border-white/20 bg-white/15 px-4 py-2">

@@ -7,16 +7,16 @@
 import type { SiteMetadata, NavigationItem } from '@/types';
 
 export const SITE_METADATA: SiteMetadata = {
-  title: 'Salman Khan | Senior Software Engineer',
+  title: 'Salman Khan | AI Frontend Engineer',
   description:
-    'Senior Software Engineer with 9+ years of experience in frontend architecture, modern web applications, micro-frontends, and AI UI integrations across EdTech, FinTech, and E-commerce.',
+    'AI frontend engineer with 9+ years of experience building React, Next.js, and Angular product interfaces for agentic workflows, conversational AI, enterprise dashboards, and complex data systems.',
   author: 'Salman Khan',
   email: 'khansalman752@gmail.com',
-  phone: '+91-9029051642',
   location: 'Mumbai, Maharashtra, India',
   timezone: 'IST (UTC+5:30)',
   profileImage: '/SalmanPhotoPassportSize.jpeg',
-  resumeLink: '/SalmanWithProjects.pdf',
+  resumeLink: '/Salman-React_Angular.pdf',
+  fullStackResumeLink: '/SalmanWithProjectLatest.pdf',
   socialLinks: {
     linkedin: 'https://www.linkedin.com/in/salman-khan-a62ab2a2/',
     github: 'https://github.com/salman4code',
@@ -84,12 +84,13 @@ export const ABOUT_CONTENT: Readonly<{
   bio: string;
   highlights: readonly string[];
 }> = {
-  title: 'Senior Software Engineer',
-  subtitle: 'Frontend architecture, AI interfaces, and enterprise web applications',
-  bio: 'I am a Senior Software Engineer with 9+ years of experience specializing in frontend architecture, modern web applications, micro-frontends, and AI UI integrations across EdTech, FinTech, and E-commerce. At Iris Software, I contribute to AgentStudio, HiSet, REMS, OneView, and enterprise platforms for global clients including ETS and MarketAxess, combining React, Next.js, TypeScript, React Flow, AG Grid, and agentic UI engineering.',
+  title: 'AI Frontend Engineer',
+  subtitle: 'Building observable, human-centered interfaces for agentic AI and enterprise products',
+  bio: 'I am an AI frontend engineer with 9+ years of experience across FinTech, EdTech, logistics, and e-commerce. My biggest achievements include rebuilding the MyGlamm mobile website from scratch during its migration to React, building the HiSET AI chatbot, and creating the OneView and REMS UIs from scratch. I specialize in React, Next.js, TypeScript, conversational interfaces, and data-rich dashboards.',
   highlights: [
     'Frontend architecture with React.js, Next.js, Angular, Redux, TypeScript, and React Flow',
-    'Agentic UI engineering for AgentStudio, MCP workflows, and conversational AI experiences',
+    'Agentic AI engineering with LangGraph, AWS Bedrock, Claude, MCP, and conversational AI experiences',
+    'Full-stack delivery with FastAPI, Node.js, Express.js, Python, Java, and SQL/NoSQL databases',
     'Enterprise financial platforms for regulatory execution, trade dashboards, and compliance',
     'Modernization of large-scale e-commerce products from Angular Universal to React and Next.js',
     'Performance engineering across SSR, AMP, Web Vitals, analytics, and high-density dashboards',

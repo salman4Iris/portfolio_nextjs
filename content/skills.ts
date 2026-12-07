@@ -120,6 +120,13 @@ export const SKILLS: readonly Skill[] = [
     category: SkillCategory.BACKEND,
     proficiency: ProficiencyLevel.ADVANCED,
     yearsOfExperience: 5,
+    relatedProjects: [
+      'rems',
+      'qrcode-verifier',
+      'ecommerce-backend',
+      'artist-rating-backend',
+      'unity-dashboard',
+    ],
   },
   {
     id: 'java',
@@ -133,6 +140,13 @@ export const SKILLS: readonly Skill[] = [
     name: 'Python',
     category: SkillCategory.BACKEND,
     proficiency: ProficiencyLevel.INTERMEDIATE,
+    yearsOfExperience: 1,
+  },
+  {
+    id: 'fastapi',
+    name: 'FastAPI',
+    category: SkillCategory.BACKEND,
+    proficiency: ProficiencyLevel.ADVANCED,
     yearsOfExperience: 1,
   },
   {
@@ -223,6 +237,14 @@ export const SKILLS: readonly Skill[] = [
     proficiency: ProficiencyLevel.INTERMEDIATE,
     yearsOfExperience: 3,
   },
+  {
+    id: 'aws-bedrock',
+    name: 'AWS Bedrock',
+    category: SkillCategory.TOOLS,
+    proficiency: ProficiencyLevel.INTERMEDIATE,
+    yearsOfExperience: 1,
+    relatedProjects: ['fnol-claims-agentic-workflow'],
+  },
 
   // TOOLS & OTHERS
   {
@@ -261,6 +283,22 @@ export const SKILLS: readonly Skill[] = [
     proficiency: ProficiencyLevel.INTERMEDIATE,
     yearsOfExperience: 1,
     relatedProjects: ['mcp-nexus'],
+  },
+  {
+    id: 'langgraph',
+    name: 'LangGraph',
+    category: SkillCategory.TOOLS,
+    proficiency: ProficiencyLevel.INTERMEDIATE,
+    yearsOfExperience: 1,
+    relatedProjects: ['fnol-claims-agentic-workflow'],
+  },
+  {
+    id: 'claude',
+    name: 'Claude',
+    category: SkillCategory.TOOLS,
+    proficiency: ProficiencyLevel.INTERMEDIATE,
+    yearsOfExperience: 1,
+    relatedProjects: ['fnol-claims-agentic-workflow'],
   },
   {
     id: 'conversational-ui',

@@ -140,6 +140,16 @@ components/
     └── Badge.tsx
 ```
 
+### Code Splitting & Lazy Loading
+
+The Next.js App Router automatically splits route segments, so route-specific code is loaded as
+users navigate. Keep content-only components as Server Components; they do not add component
+JavaScript to the browser bundle and generally do not benefit from client-side lazy loading.
+
+Use lazy loading for optional, client-side features that are expensive or below the fold. Keep
+critical navigation and above-the-fold content available immediately, and provide a fallback when
+deferring visible content.
+
 ### Component File Naming
 
 **Use PascalCase for component files:**

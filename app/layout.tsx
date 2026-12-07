@@ -10,7 +10,7 @@ import Script from 'next/script';
 import { ThemeProvider } from 'next-themes';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-import { CursorEffect } from '@/components/CursorEffect';
+import { DeferredCursorEffect } from '@/components/DeferredCursorEffect';
 import { SITE_METADATA } from '@/content/site-config';
 import './globals.css';
 
@@ -19,7 +19,19 @@ export const metadata: Metadata = {
   description: SITE_METADATA.description,
   authors: [{ name: SITE_METADATA.author }],
   creator: SITE_METADATA.author,
-  keywords: ['React', 'Next.js', 'TypeScript', 'Full-Stack Developer', 'Software Engineer'],
+  keywords: [
+    'React',
+    'Next.js',
+    'Angular',
+    'TypeScript',
+    'Redux',
+    'AG Grid',
+    'AI Frontend Engineer',
+    'Agentic UI',
+    'LangGraph',
+    'React Flow',
+    'AI Software Engineer',
+  ],
   openGraph: {
     type: 'website',
     locale: 'en_US',
@@ -66,7 +78,7 @@ export default function RootLayout({ children }: RootLayoutProps): JSX.Element {
           <Header />
           <main className="flex-grow">{children}</main>
           <Footer />
-          <CursorEffect />
+          <DeferredCursorEffect />
         </ThemeProvider>
       </body>
     </html>

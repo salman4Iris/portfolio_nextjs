@@ -4,9 +4,6 @@
  * ES6+ TypeScript React component
  */
 
-'use client';
-
-import React from 'react';
 import Link from 'next/link';
 import { SITE_METADATA, FOOTER_TEXT } from '@/content/site-config';
 
@@ -26,8 +23,8 @@ export const Footer = (): JSX.Element => {
           <div>
             <h3 className="mb-4 font-bold text-white">About</h3>
             <p className="text-sm leading-6 text-slate-400">
-              Senior Software Engineer specializing in frontend architecture, AI interfaces,
-              micro-frontends, and enterprise web applications.
+              AI frontend engineer specializing in React, Next.js, TypeScript, agentic workflows,
+              conversational UI, and enterprise dashboards. Immediate joiner.
             </p>
           </div>
 
@@ -69,14 +66,6 @@ export const Footer = (): JSX.Element => {
                   className="text-slate-400 transition-colors hover:text-pink-300"
                 >
                   {SITE_METADATA.email}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`tel:${SITE_METADATA.phone}`}
-                  className="text-slate-400 transition-colors hover:text-pink-300"
-                >
-                  {SITE_METADATA.phone}
                 </a>
               </li>
               <li className="text-slate-400">{SITE_METADATA.location}</li>

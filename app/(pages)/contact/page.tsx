@@ -17,7 +17,6 @@ export default function ContactPage(): JSX.Element {
     email: '',
     subject: '',
     message: '',
-    phone: '',
   });
 
   const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
@@ -46,7 +45,6 @@ export default function ContactPage(): JSX.Element {
         email: '',
         subject: '',
         message: '',
-        phone: '',
       });
 
       setTimeout(() => {
@@ -70,6 +68,7 @@ export default function ContactPage(): JSX.Element {
           <h1 className="page-title mb-4">Get In Touch</h1>
           <p className="max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-400">
             Have a project in mind or want to discuss opportunities? I&apos;d love to hear from you.
+            As an immediate joiner, I&apos;m available to discuss full-time opportunities quickly.
             Feel free to reach out via the form or through the contact details below.
           </p>
         </div>
@@ -101,20 +100,6 @@ export default function ContactPage(): JSX.Element {
               </a>
               <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
                 I respond to emails within 24 hours
-              </p>
-            </div>
-
-            {/* PHONE */}
-            <div className="surface-card">
-              <h3 className="mb-2 font-bold text-slate-900 dark:text-white">Phone</h3>
-              <a
-                href={`tel:${SITE_METADATA.phone}`}
-                className="font-medium text-cyan-700 hover:text-violet-700 dark:text-cyan-300 dark:hover:text-violet-300"
-              >
-                {SITE_METADATA.phone}
-              </a>
-              <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-                Available for calls during business hours (IST)
               </p>
             </div>
 
@@ -204,21 +189,6 @@ export default function ContactPage(): JSX.Element {
                     required
                     className="w-full rounded-xl border border-[var(--home-border)] bg-white/75 px-4 py-3 text-slate-900 placeholder-slate-500 transition-shadow focus:border-cyan-500 focus:outline-none focus:ring-4 focus:ring-cyan-500/15 dark:bg-white/5 dark:text-white dark:placeholder-slate-400"
                     placeholder="your@email.com"
-                  />
-                </div>
-
-                {/* PHONE (Optional) */}
-                <div>
-                  <label className="mb-2 block text-sm font-semibold text-slate-800 dark:text-slate-200">
-                    Phone (Optional)
-                  </label>
-                  <input
-                    type="tel"
-                    name="phone"
-                    value={formData.phone}
-                    onChange={handleChange}
-                    className="w-full rounded-xl border border-[var(--home-border)] bg-white/75 px-4 py-3 text-slate-900 placeholder-slate-500 transition-shadow focus:border-cyan-500 focus:outline-none focus:ring-4 focus:ring-cyan-500/15 dark:bg-white/5 dark:text-white dark:placeholder-slate-400"
-                    placeholder="+91 (optional)"
                   />
                 </div>
 

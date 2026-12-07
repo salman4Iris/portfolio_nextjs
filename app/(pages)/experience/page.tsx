@@ -21,8 +21,9 @@ export default function ExperiencePage(): JSX.Element {
         <div className="mb-12">
           <h1 className="page-title mb-4">Experience</h1>
           <p className="max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-400">
-            {totalYears}+ years of professional experience in full-stack web development, leading
-            projects, and mentoring engineering teams.
+            {totalYears}+ years of professional experience in frontend architecture and
+            React/Angular development, with supporting full-stack delivery and engineering
+            leadership.
           </p>
         </div>
       </SectionWrapper>

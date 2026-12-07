@@ -54,7 +54,7 @@ export const Header = (): JSX.Element => {
               Salman Khan
             </span>
             <span className="mt-1 block text-[10px] font-medium uppercase tracking-[0.2em] text-slate-400">
-              Developer &amp; Designer
+              AI Frontend Engineer
             </span>
           </div>
         </Link>
@@ -87,8 +87,21 @@ export const Header = (): JSX.Element => {
               href={SITE_METADATA.resumeLink}
               download
               className="rounded-lg p-2 text-slate-600 transition-colors hover:bg-slate-900/5 hover:text-cyan-600 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-cyan-400"
-              aria-label="Download Resume"
-              title="Download Resume"
+              aria-label="Download Frontend Resume"
+              title="Frontend Resume"
+            >
+              <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9H13V6h-2v5H8.5l3.5 3.5 3.5-3.5z" />
+              </svg>
+            </a>
+          )}
+          {SITE_METADATA.fullStackResumeLink && (
+            <a
+              href={SITE_METADATA.fullStackResumeLink}
+              download
+              className="rounded-lg p-2 text-slate-600 transition-colors hover:bg-slate-900/5 hover:text-violet-600 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-violet-400"
+              aria-label="Download Full-Stack Resume"
+              title="Full-Stack Resume"
             >
               <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9H13V6h-2v5H8.5l3.5 3.5 3.5-3.5z" />

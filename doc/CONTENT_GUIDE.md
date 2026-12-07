@@ -345,7 +345,6 @@ export const SITE_METADATA: SiteMetadata = {
   description: 'Portfolio description...',
   author: 'Salman Khan',
   email: 'khansalman752@gmail.com', // UPDATE EMAIL
-  phone: '+91-9029051642', // UPDATE PHONE
   location: 'Mumbai-400043, Maharashtra',
   timezone: 'IST (UTC+5:30)',
   socialLinks: {

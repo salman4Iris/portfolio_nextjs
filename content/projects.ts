@@ -8,6 +8,65 @@ import type { Project } from '@/types';
 
 export const PROJECTS: readonly Project[] = [
   {
+    id: 'fnol-claims-agentic-workflow',
+    title: 'FNOL Claims Agentic Workflow',
+    description:
+      'Developed an AI-powered FNOL claims processing platform using LangGraph, AWS Bedrock, and Claude with a multi-agent architecture. Built FastAPI services for claim extraction, policy validation across eight business rules, risk assessment, and automated decision routing, with React dashboards for RBAC, audit trails, workflow monitoring, and PostgreSQL persistence.',
+    shortDescription:
+      'Multi-agent AI platform for automated first notice of loss claims processing',
+    technologies: [
+      'TypeScript',
+      'React',
+      'Python',
+      'FastAPI',
+      'LangGraph',
+      'AWS Bedrock',
+      'Claude',
+      'PostgreSQL',
+    ],
+    duration: 'Oct 2026 - Present',
+    role: 'Senior Software Engineer',
+    company: 'Iris Software Pvt. Ltd.',
+    highlights: [
+      'Multi-agent FNOL claims workflow',
+      'LangGraph orchestration with AWS Bedrock and Claude',
+      'FastAPI services for extraction and policy validation',
+      'RBAC, audit trails, and workflow monitoring dashboard',
+      'PostgreSQL persistence and automated decision routing',
+    ],
+    featured: false,
+    links: {},
+  },
+  {
+    id: 'freight-brokerage-tms',
+    title: 'Freight Brokerage & Transportation Management Platform',
+    description:
+      'Developed a full-stack transportation management platform for freight operations, including multi-stop shipments, bid and tender workflows, carrier tracking, and document management. Built JWT-secured REST APIs and PostgreSQL persistence, with cloud storage integration and responsive Angular 17 dashboards using Angular Material and RxJS.',
+    shortDescription: 'Full-stack TMS for freight operations, tendering, and carrier management',
+    technologies: [
+      'Angular',
+      'Angular 17',
+      'TypeScript',
+      'RxJS',
+      'Python',
+      'FastAPI',
+      'PostgreSQL',
+      'JWT',
+    ],
+    duration: 'Recent',
+    role: 'Full-Stack Software Engineer',
+    company: 'Iris Software Pvt. Ltd.',
+    highlights: [
+      'Multi-stop shipment management',
+      'Bid and tender workflows',
+      'Carrier tracking and document management',
+      'JWT authentication and PostgreSQL persistence',
+      'Responsive Angular 17 and Angular Material dashboards',
+    ],
+    featured: false,
+    links: {},
+  },
+  {
     id: 'iris-agent-studio',
     title: 'Iris Agent Studio',
     description:
@@ -262,7 +321,15 @@ export const PROJECTS: readonly Project[] = [
     description:
       'Built and maintained an Angular 10 content management system used by product and customer support teams to manage products, customers, discounts, orders, and content.',
     shortDescription: 'E-commerce content management system for operations teams',
-    technologies: ['Angular', 'Material Design', 'Bootstrap', 'TypeScript', 'HTML', 'CSS', 'Socket.io'],
+    technologies: [
+      'Angular',
+      'Material Design',
+      'Bootstrap',
+      'TypeScript',
+      'HTML',
+      'CSS',
+      'Socket.io',
+    ],
     duration: 'May 1 2020 - Aug 30 2021',
     role: 'Software Engineer',
     company: 'Good Glamm Group (formerly MyGlamm)',

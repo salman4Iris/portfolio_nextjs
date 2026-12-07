@@ -15,7 +15,7 @@ export const EXPERIENCES: readonly Experience[] = [
     startDate: '2021-09-01',
     endDate: '2026-09-17',
     description:
-      'Contributing to frontend engineering for AgentStudio and AI-powered web applications for Educational Testing Service (ETS) and MarketAxess. Builds interactive React interfaces for agent orchestration, conversational UI, enterprise trading workflows, and high-density data dashboards.',
+      'Senior frontend engineering for agentic AI, educational technology, freight operations, and financial applications for Educational Testing Service (ETS) and MarketAxess. Builds React and Angular interfaces for autonomous agent workflows, conversational UI, transportation management, enterprise trading, approval workflows, and high-density data dashboards.',
     isCurrent: true,
     technologies: [
       'React.js',
@@ -29,6 +29,10 @@ export const EXPERIENCES: readonly Experience[] = [
       'Java',
       'JavaScript',
       'Docker',
+      'FastAPI',
+      'LangGraph',
+      'AWS Bedrock',
+      'Claude',
       'Oracle SQL',
       'Material Design',
       'AG Grid',
@@ -36,9 +40,11 @@ export const EXPERIENCES: readonly Experience[] = [
       'GitHub Copilot',
     ],
     keyResults: [
-      'Contributed to AgentStudio interfaces for configuring, orchestrating, and monitoring AI agents',
+      'Built React and Angular enterprise interfaces for financial, educational, logistics, and AI workflows',
+      'Architected and deployed REMS and OneView frontend platforms with AG Grid and complex approval workflows',
       'Engineered the HiSet conversational UI for ETS using Next.js and streamed backend responses',
-      'Architected and deployed REMS and OneView from scratch for enterprise financial workflows',
+      'Contributed to AgentStudio node canvases for configuring, orchestrating, and monitoring AI agents',
+      'Built React dashboards and backend integrations for the FNOL claims agentic workflow',
       'Successfully launched and deployed the OneView application to production in Feb 2025',
       'Successfully launched the REMS application to production in 2024',
       'Received two Client Appreciation Awards in 2024 and Employee of the Month in Nov 2021',
@@ -85,7 +91,7 @@ export const EXPERIENCES: readonly Experience[] = [
     keyResults: [
       'Developed the MyGlamm website from the ground up and deployed to production',
       'Led the frontend team for 6 months and mentored developers through project delivery',
-      'Built REST APIs, CMS workflows, analytics integrations, and customer communication tooling',
+      'Built Angular CMS workflows and React/Next.js experiences with analytics and checkout integrations',
     ],
     achievements: [
       'Created seamless checkout flow to enhance customer purchase experience',

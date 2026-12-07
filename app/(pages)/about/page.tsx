@@ -94,22 +94,23 @@ export default function AboutPage(): JSX.Element {
             Areas of Expertise
           </h2>
           <p className="max-w-2xl leading-7 text-slate-600 dark:text-slate-400">
-            Specializing in frontend architecture, agentic AI interfaces, enterprise platforms, and
-            full-stack web development across multiple domains.
+            Specializing in AI frontend architecture, observable agent workflows, conversational
+            interfaces, and data-intensive enterprise products.
           </p>
         </div>
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {[
             {
-              title: 'Frontend Development',
+              title: 'AI Frontend Development',
               description:
-                'React, Next.js, TypeScript, React Flow, Angular, and modern UI frameworks',
+                'React, Next.js, TypeScript, React Flow, streaming UI, and human-centered AI experiences',
               icon: '🎨',
             },
             {
               title: 'Backend Development',
-              description: 'Node.js, Express, Python tooling, Java, REST APIs, and databases',
+              description:
+                'FastAPI, Node.js, Express, Python tooling, Java, REST APIs, and databases',
               icon: '⚙️',
             },
             {
@@ -125,8 +126,14 @@ export default function AboutPage(): JSX.Element {
             {
               title: 'Agentic AI Interfaces',
               description:
-                'AgentStudio, MCP workflows, conversational UI, and AI response rendering',
+                'LangGraph, AWS Bedrock, Claude, AgentStudio, MCP, and conversational UI',
               icon: '🤖',
+            },
+            {
+              title: 'Claims & Logistics',
+              description:
+                'FNOL automation, freight operations, transportation management, and document workflows',
+              icon: '🚚',
             },
             {
               title: 'Trading Systems',

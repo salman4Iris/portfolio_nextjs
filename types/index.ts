@@ -150,7 +150,6 @@ export interface ContactFormData {
   readonly email: string;
   readonly subject: string;
   readonly message: string;
-  readonly phone?: string;
 }
 
 /**
@@ -162,11 +161,11 @@ export interface SiteMetadata {
   readonly description: string;
   readonly author: string;
   readonly email: string;
-  readonly phone: string;
   readonly location: string;
   readonly timezone: string;
   readonly profileImage?: string;
   readonly resumeLink?: string;
+  readonly fullStackResumeLink?: string;
   readonly socialLinks: {
     readonly linkedin?: string;
     readonly github?: string;

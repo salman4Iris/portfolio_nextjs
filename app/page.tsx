@@ -11,8 +11,7 @@ import SectionWrapper from '@/components/SectionWrapper';
 import ProjectCard from '@/components/ProjectCard';
 import ExperienceItem from '@/components/ExperienceItem';
 import SkillCard from '@/components/SkillCard';
-import { DigitalExperienceCarousel } from '@/components/DigitalExperienceCarousel';
-import { TestimonialsCarousel } from '@/components/TestimonialsCarousel';
+import { DeferredCarousel } from '@/components/DeferredCarousel';
 import { ABOUT_CONTENT, SITE_METADATA } from '@/content/site-config';
 import { getFeaturedBlogPosts } from '@/content/blog';
 import { getSortedExperiences, calculateTotalExperienceYears } from '@/content/experience';
@@ -85,7 +84,10 @@ export default function Home(): JSX.Element {
           </p>
         </div>
 
-        <DigitalExperienceCarousel highlights={ABOUT_CONTENT.highlights.slice(0, 6)} />
+        <DeferredCarousel
+          kind="digital-experience"
+          highlights={ABOUT_CONTENT.highlights.slice(0, 6)}
+        />
       </SectionWrapper>
 
       <SectionWrapper id="experience" className="bg-[var(--home-background)]">
@@ -138,7 +140,8 @@ export default function Home(): JSX.Element {
               Featured projects
             </h2>
             <p className="max-w-2xl text-lg text-slate-600 dark:text-slate-400">
-              A selection of recent work across AI interfaces, financial workflows, and commerce.
+              A selection of AI interfaces, agent workflows, and enterprise frontend systems across
+              insurance, education, trading, freight, and commerce.
             </p>
           </div>
           <Link href="/projects" className="font-bold text-cyan-600 dark:text-cyan-400">
@@ -161,7 +164,7 @@ export default function Home(): JSX.Element {
             What colleagues say
           </h2>
         </div>
-        <TestimonialsCarousel testimonials={TESTIMONIALS} />
+        <DeferredCarousel kind="testimonials" testimonials={TESTIMONIALS} />
       </SectionWrapper>
 
       <SectionWrapper id="blog" className="bg-[var(--home-background)]">
@@ -214,7 +217,7 @@ export default function Home(): JSX.Element {
           </h2>
           <p className="mx-auto mb-8 max-w-2xl text-lg leading-8 text-blue-100">
             I&apos;m always interested in thoughtful products, complex frontend problems, and teams
-            that care about the details.
+            that care about the details. Immediate joiner, available for full-time opportunities.
           </p>
           <Link
             href="/contact"

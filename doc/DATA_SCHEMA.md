@@ -272,7 +272,6 @@ export interface SiteMetadata {
   readonly description: string; // Meta description
   readonly author: string; // Your name
   readonly email: string; // Contact email
-  readonly phone: string; // Contact phone
   readonly location: string; // City, State
   readonly timezone: string; // Timezone identifier
   readonly socialLinks: {
@@ -292,7 +291,6 @@ export interface SiteMetadata {
   description: 'Portfolio with 9+ years experience...',
   author: 'Salman Khan',
   email: 'khansalman752@gmail.com',
-  phone: '+91-9029051642',
   location: 'Mumbai-400043, Maharashtra',
   timezone: 'IST (UTC+5:30)',
   socialLinks: {
@@ -312,7 +310,6 @@ export interface ContactFormData {
   readonly email: string; // Email address
   readonly subject: string; // Message subject
   readonly message: string; // Message body
-  readonly phone?: string; // Optional phone number
 }
 ```
 
